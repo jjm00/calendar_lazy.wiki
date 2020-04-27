@@ -24,3 +24,4 @@
 화면 개요
    
 
+![달력 사진 프로토타입](https://user-images.githubusercontent.com/64358386/80419110-7b0c2980-8913-11ea-998e-8d3b8440c672.png)
