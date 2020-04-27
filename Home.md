@@ -25,3 +25,5 @@
    
 
 ![달력 사진 프로토타입](https://user-images.githubusercontent.com/64358386/80419110-7b0c2980-8913-11ea-998e-8d3b8440c672.png)
+![일정 상세](https://user-images.githubusercontent.com/64358386/80419510-3d5bd080-8914-11ea-931a-2a2a3e135b54.png)
+![상점 페이지](https://user-images.githubusercontent.com/64358386/80419578-5ebcbc80-8914-11ea-8a02-b9c53363a588.png)
